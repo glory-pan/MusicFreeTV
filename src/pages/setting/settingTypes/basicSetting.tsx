@@ -213,6 +213,17 @@ export default function BasicSetting() {
                     "basic.showExitOnNotification",
                     showExitOnNotification ?? false,
                 ),
+                {
+                    title: "音效与均衡器",
+                    right: (
+                        <ThemeText style={styles.centerText}>
+                            10 段 EQ · 11 种音效
+                        </ThemeText>
+                    ),
+                    onPress: () => {
+                        navigate(ROUTE_PATH.EQUALIZER);
+                    },
+                },
             ],
         },
         {
@@ -547,7 +558,7 @@ export default function BasicSetting() {
                     title: "glory重构TV版",
                     right: (
                         <ThemeText fontColor="textSecondary">
-                            遥控器深度适配 · v1.0.0 ›
+                            遥控器深度适配 · v1.0.2 ›
                         </ThemeText>
                     ),
                     onPress: () => {

@@ -5,7 +5,7 @@ import DeviceInfo from "react-native-device-info";
  * 更新检查：直接读本项目的 GitHub Releases。
  *
  * 版本号怎么比：这个仓库每次发版只递增 versionCode（1.0.0(100097) 这种），
- * versionName 一直是 1.0.0，所以拿 tag 里的 rNN 换算成 versionCode 与本地比，
+ * versionName 现在是 1.0.2，所以拿 tag 里的 rNN 换算成 versionCode 与本地比，
  * 换算规则与构建脚本一致：versionCode = 99999 + rNN。
  */
 const REPO = "glory-pan/MusicFreeTV";

@@ -85,7 +85,7 @@ export default function About() {
                     MusicFree TV
                 </ThemeText>
                 <ThemeText fontColor="textSecondary" style={styles.subTitle}>
-                    glory 重构电视版 · 遥控器深度适配 · v1.0.0
+                    glory 重构电视版 · 遥控器深度适配 · v1.0.2
                 </ThemeText>
 
                 <SectionTitle>声明</SectionTitle>
@@ -137,9 +137,9 @@ export default function About() {
 
                 <SectionTitle>版本与安装</SectionTitle>
                 <ThemeText style={styles.body}>
-                    电视版版本号固定为{" "}
-                    <ThemeText fontWeight="bold">1.0.0</ThemeText>
-                    ，每次改造只往上加内部版本号（versionCode），签名始终一致，
+                    当前版本为{" "}
+                    <ThemeText fontWeight="bold">1.0.2</ThemeText>
+                    ，每次改造会同时上调内部版本号（versionCode），签名始终一致，
                     所以新包可以直接覆盖安装，不用先卸载、歌单和插件都留着。
                 </ThemeText>
 

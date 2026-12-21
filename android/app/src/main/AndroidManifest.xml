@@ -1,7 +1,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android" package="fun.upup.musicfree">
 
         <!-- 仅面向电视盒子 / TV：必须具备 Leanback 功能，不要求触摸屏 -->
-    <uses-feature android:name="android.software.leanback" android:required="true" />
+    <uses-feature android:name="android.software.leanback" android:required="false" />
     <uses-feature android:name="android.hardware.touchscreen" android:required="false" />
     <uses-feature android:name="android.hardware.faketouch" android:required="false" />
     <uses-feature android:name="android.hardware.gamepad" android:required="false" />
@@ -30,6 +30,7 @@
       android:requestLegacyExternalStorage="true"
       android:usesCleartextTraffic="true"
       android:extractNativeLibs="true"
+      android:largeHeap="true"
     >
       <provider
         android:name="androidx.core.content.FileProvider"

@@ -115,7 +115,10 @@ static def getVersion() {
 // }
 
 def appVersion = getVersion()
-def appVersionCode = 100099
+// 版本号规则：versionCode = 99999 + 发版序号（rNN），与软件内「检查更新」的
+// 换算保持一致（src/utils/checkUpdate.ts 里 codeFromTag 就是这个公式）
+def appReleaseNumber = 104
+def appVersionCode = 99999 + appReleaseNumber
 // TV 版独立版本号，避免与原手机版互相覆盖
 def appVersionNameSuffix = ""
 
@@ -146,7 +149,11 @@ android {
         // 仓库里不放签名密钥：没有 keystore.properties 时 release 自动退回 debug 签名，
         // 保证任何人 clone 下来都能直接 assembleRelease 试装。
          release {
+            // 老电视（安卓6/7 定制安装器）只认 v1(JAR) 签名，v2/v3 一起开，兼容面最大
             if (hasReleaseKeystore) {
+                enableV1Signing true
+                enableV2Signing true
+                enableV3Signing true
                 storeFile file(keystoreProperties['RELEASE_STORE_FILE'])
                 storePassword keystoreProperties['RELEASE_STORE_PASSWORD']
                 keyAlias keystoreProperties['RELEASE_KEY_ALIAS']

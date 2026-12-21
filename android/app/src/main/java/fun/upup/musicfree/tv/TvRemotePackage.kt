@@ -11,6 +11,7 @@ class TvRemotePackage : ReactPackage {
             TvRemoteModule(reactContext),
             TvQrServerModule(reactContext),
             TvEqualizerModule(reactContext),
+            TvAudioFxModule(reactContext),
             TvVideoModule(reactContext),
             TvUpdaterModule(reactContext),
         )
